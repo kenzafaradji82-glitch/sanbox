@@ -1,0 +1,15 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4ff;
+  color: #222222;
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+h1 {
+  color: #3730a3;
+}
+
+h2 {
+  color: #6d28d9;
+}
